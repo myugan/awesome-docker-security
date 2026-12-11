@@ -72,6 +72,7 @@ List of awesome resources about docker security included books, blogs, video, to
 - [lynis](https://github.com/CISOfy/Lynis) - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.
 - [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) - An open source, general-purpose policy engine that enables unified, context-aware policy enforcement across the entire stack.
 - [opa-docker-authz](https://github.com/open-policy-agent/opa-docker-authz) - A policy-enabled authorization plugin for Docker. 
+- [ComplyProof](https://github.com/oriancy/complyproof) - Local, zero-egress MIT scanner for Docker Compose and AI manifests with EU AI Act (Reg. (EU) 2026/1744), DORA ICT, SOC 2, and CycloneDX 1.5 AI-BOM compliance checks.
 
 ### Pentesting
 
