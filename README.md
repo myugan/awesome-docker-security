@@ -55,6 +55,7 @@ List of awesome resources about docker security included books, blogs, video, to
 - [Firecracker](https://github.com/firecracker-microvm/firecracker-containerd) - An open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services.
 
 ### Container Scanning
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine (Blood language) that verifies OCI image layers by SHA-256 digest and size, with content-addressed storage and verified rootfs assembly.
 
 - [trivy](https://github.com/aquasecurity/trivy) - A simple and comprehensive Vulnerability Scanner for Containers, suitable for CI.
 - [Clair](https://github.com/quay/clair) - Vulnerability Static Analysis to discovering Common Vulnerability Exposure (CVE) on containers and can integrate with CI like Gitlab CI which included on their [template](https://docs.gitlab.com/ee/user/application_security/container_scanning/).
