@@ -101,7 +101,7 @@ List of awesome resources about docker security included books, blogs, video, to
 - [hadolint](https://github.com/hadolint/hadolint) - A smarter Dockerfile linter that helps you build best practice Docker images.
 - [ReleaseRun Dockerfile Linter](https://releaserun.com/tools/dockerfile-linter/) - Browser-based Dockerfile linter for security and best-practice checks with remediation suggestions.
 - [dockle](https://github.com/goodwithtech/dockle) - Container image linter, help you to build the best practices Docker image.
-- [RemMap container audit](https://github.com/remmapai/remmap) - Offline, zero-dependency security auditor (`remmap container`) for Dockerfiles and Docker Compose files, also covering Kubernetes manifests, Helm values, and Terraform, with SARIF 2.1.0 output. Included in flagship RemMap v0.14.0, MIT.
+- [RemMap container audit](https://github.com/remmapai/remmap) - Offline, zero-dependency security auditor (`remmap container`) for Dockerfiles and Docker Compose files, also covering Kubernetes manifests, Helm values, and Terraform, with SARIF 2.1.0 output. Included in flagship RemMap, which provides security and optimization scanning for MCP servers and configs, agent skills, plugins, A2A cards, and LLM gateways, through a CLI, an MCP server, and CI. MIT.
 - [docker_auth](https://github.com/cesanta/docker_auth) - Authentication server for Docker Registry 2.
 - [bane](https://github.com/genuinetools/bane) - Custom & better AppArmor profile generator for Docker containers.
 - [secret-diver](https://github.com/cider-rnd/secret-diver) - Analyzes secrets in containers.
